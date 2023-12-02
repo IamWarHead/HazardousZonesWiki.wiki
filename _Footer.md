@@ -1,1 +1,1 @@
-Brought to you by IamWarHead
+By gamers for gamers. This mod was brought to you by IamWarhead
