@@ -1,3 +1,3 @@
-![image](https://github.com/IamWarHead/HazardousZonesWiki/assets/78622932/87938109-0818-456a-a03a-e57d04a289d7)
+![image](https://i.imgur.com/0RDUUysl.png)
 
 Embark on a riveting and perilous adventure with the Hazardous Zones mod for Project Zomboid. This immersive addition revolutionizes the survival experience, introducing hazardous zones fraught with nuclear radiation and biohazard threats. Prepare for a heightened level of strategic gameplay as you navigate through danger-infested landscapes, equipped with the tools necessary to detect, manage, and survive in these hostile environments.
